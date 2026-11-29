@@ -64,8 +64,8 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","file/FA+Spiders-v2.2.zip","file/FreshAnimations_v1.10.5.zip","file/RAYs_3D_Rails_v3.0.zip","file/cubic-sun-moon-v1.8.5.zip","continuity:default","file/FA+Objects-v2.1.zip","file/FA+All_Extensions-v1.9.zip","file/Better_Animations.zip","file/§a§lVocal Villagers §r§71.2.zip","file/Icons - Enchantments v.1.2.zip","file/IconosP.zip","file/applied-interfaces_1-21-11.zip","file/Visible Ancient Debris 26.2.zip","file/plush_ralsei_totem.zip","file/PANASLAND 3 RP","file/jarona.zip"]
-incompatibleResourcePacks:["file/RAYs_3D_Rails_v3.0.zip","file/cubic-sun-moon-v1.8.5.zip","file/Better_Animations.zip","file/§a§lVocal Villagers §r§71.2.zip","file/applied-interfaces_1-21-11.zip","file/plush_ralsei_totem.zip"]
+resourcePacks:["vanilla","file/applied-interfaces_1-21-11.zip","file/§a§lVocal Villagers §r§71.2.zip","file/FreshAnimations_v1.10.5.zip","file/FA+Spiders-v2.2.zip","file/FA+Objects-v2.1.zip","file/Better_Dogs_V0.41.zip","file/Icons - Enchantments v.1.2.zip","file/IconosP.zip","file/Better_Animations.zip","file/FA+All_Extensions-v1.9.zip","file/RAYs_3D_Rails_v3.0.zip","continuity:default","file/PANASLAND 3 RP"]
+incompatibleResourcePacks:["file/applied-interfaces_1-21-11.zip","file/§a§lVocal Villagers §r§71.2.zip","file/Better_Dogs_V0.41.zip","file/Better_Animations.zip","file/RAYs_3D_Rails_v3.0.zip"]
 lastServer:192.168.100.22:6767
 lang:es_mx
 chatVisibility:0

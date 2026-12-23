@@ -273,7 +273,7 @@ decoration_overlay {
 decoration_overlay {
   overlay_type = snowfall
   instance_identifier = b73e4c0e-39ed-4200-a6e8-c4d8b6bc84ca-1778568026078
-  show_decoration_overlay = false
+  show_decoration_overlay = true
   snow_intensity = 1.0
   snow_scale = 1.0
   snow_speed = 1.0
@@ -310,7 +310,7 @@ decoration_overlay {
 decoration_overlay {
   overlay_type = leaves
   instance_identifier = ec7116ce-8196-4575-b13b-b16d53113666-1778568026078
-  show_decoration_overlay = true
+  show_decoration_overlay = false
   leaves_density = 1.0
   leaves_wind_intensity = 1.0
   leaves_wind_blows = false
